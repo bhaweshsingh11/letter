@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Small Letter ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="rain-overlay" id="rainOverlay" aria-hidden="true"></div>
+
+<!-- WELCOME POPUP -->
+<section class="screen welcome-screen active" id="welcomeScreen">
+    <div class="mail-intro">
+        <div class="mail-stars" aria-hidden="true">✦ &nbsp;✦ &nbsp;✦</div>
+        <p class="mail-kicker">A SPECIAL DELIVERY</p>
+        <h1>You got a mail</h1>
+
+        <div class="mail-envelope" role="button" tabindex="0" aria-label="Open the envelope">
+            <div class="mail-paper"></div>
+            <div class="mail-front"></div>
+            <div class="mail-flap"></div>
+            <div class="mail-seal">♡</div>
+        </div>
+
+        <p class="mail-hint">Tap the envelope to open</p>
+        <p class="mail-message">A little letter, made with a little thought ♡</p>
+
+        <button id="continueBtn">Open the letter <span aria-hidden="true">→</span></button>
+    </div>
+</section>
+
+<!-- ACTUAL LETTER -->
+<section class="screen letter-screen" id="letterScreen">
+
+    <div class="paper-scene">
+
+        <div class="back-paper">
+            <div class="paper-heart">♥</div>
+        </div>
+
+        <article class="final-letter">
+
+            <h2>Dear Jyoti,</h2>
+
+            <div class="letter-content">
+                <p>Some things are better written than spoken.</p>
+
+                <p>This isn't a handwritten letter, but you can call it a typed letter haha. But it has the same letter-like vibe, and when the vibe is there, does it really matter whether it's handwritten or typed? 😅</p>
+
+                <p>Social media par har jagah Letter Writing Day ki reels aa rahi thi, toh socha main bhi kuch kar hi leta hoon. 😅</p>
+
+                <p>I'm glad our paths crossed, and I'm grateful for the little conversations, memories and moments we've shared.</p>
+
+                <p>Zyada kuch nahi likh raha, kyunki hum dono ke exams bhi hain, so keeping it simple.</p>
+
+                <p>I just want to say, keep smiling, keep shining, and never stop being yourself.</p>
+            </div>
+
+            <div class="signature">
+                Take care,<br>
+                Bhawesh ♡
+            </div>
+
+            <div class="corner-heart">♡</div>
+
+        </article>
+
+        <div class="tulips">💐</div>
+
+    </div>
+
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
